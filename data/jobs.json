@@ -1,7 +1,10 @@
 {
  "sample": false,
- "generated_at": "2026-11-30T03:05:49.414Z",
- "new_ids": [],
+ "generated_at": "2026-12-01T10:21:21.461Z",
+ "new_ids": [
+  "9150b2dc4d",
+  "db5c149cae"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
@@ -25,6 +28,67 @@
   }
  },
  "jobs": [
+  {
+   "id": "9150b2dc4d",
+   "title": "International Expansion Operations Associate",
+   "company": "Coinbase",
+   "category": "Operations Support",
+   "niche": "Legal and Compliance",
+   "source": "We Work Remotely",
+   "published_at": "2026-12-01T06:02:12.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Full-Time",
+   "score": 79,
+   "verification": "confirmed",
+   "summary": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls…",
+   "responsibilities": [
+    "Own end-to-end operational planning for asset listings in new market entries, ensuring compliance, liquidity, and support workflows are aligned for a high-trust",
+    "Translate regulatory, product, and compliance requirements into scalable, documented processes that support growth across multiple jurisdictions",
+    "Drive resolution of cross-regional bottlenecks by analyzing workflow data, identifying root causes, and implementing scalable solutions",
+    "Partner with Product, Engineering, Legal, Compliance, and regional teams to align on SLAs, escalation paths, and launch readiness criteria"
+   ],
+   "qualifications": [],
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate",
+   "first_seen": "2026-12-01T10:21:21.461Z"
+  },
+  {
+   "id": "db5c149cae",
+   "title": "Onboarding Operations Specialist 1",
+   "company": "Twilio",
+   "category": "Operations Support",
+   "niche": "Recruitment and HR",
+   "source": "We Work Remotely",
+   "published_at": "2026-11-30T18:33:00.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Full-Time",
+   "score": 93,
+   "verification": "confirmed",
+   "summary": "Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedica…",
+   "responsibilities": [
+    "In this role, you’ll:",
+    "Provide support for common customer inquiries received by email to ensure customers have an excellent experience with Twilio.",
+    "Assess the nature of product or service issues and resolve basic-to-intermediate level problems.",
+    "Log customer interactions and tag/categorize issues accordingly."
+   ],
+   "qualifications": [
+    "Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just",
+    "Required:",
+    "You're thorough, organized, and detail-oriented, and you’re able to prioritize and execute multiple processes.",
+    "Experience Required: 1 - 3 Yrs*( depending on candidature)"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/twilio-onboarding-operations-specialist-1",
+   "first_seen": "2026-12-01T10:21:21.461Z"
+  },
   {
    "id": "b0619223e0",
    "title": "Technical Customer Support Specialist",
