@@ -1,11 +1,11 @@
 {
  "sample": false,
- "generated_at": "2026-12-03T21:18:36.077Z",
+ "generated_at": "2026-12-04T10:54:29.378Z",
  "new_ids": [],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 60
+   "fetched": 64
   },
   "wwr": {
    "ok": true,
@@ -588,39 +588,6 @@
     "Experience supporting US-based customers is strongly preferred."
    ],
    "url": "https://remoteOK.com/remote-jobs/remote-hil-support-specialist-extend-your-team-1137711",
-   "first_seen": "2026-11-13T06:17:27.035Z"
-  },
-  {
-   "id": "b10bf2a6c8",
-   "title": "Entry Level Scheduling &amp; Coordinating Reservations Online",
-   "company": "Destination Careers",
-   "category": "Scheduling and Coordination",
-   "niche": "Travel, Hospitality and Rentals",
-   "source": "Remote OK",
-   "published_at": "2026-11-04T00:00:06.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Not stated",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": null,
-   "score": 73,
-   "verification": "needs",
-   "summary": "About Us: We are a client coordination and services company that supports individuals and organizations with scheduling, reservations, and service-related logistics. We focus on clear communication, organized workflows, and delivering a consistent, high-quality client experience. Position Overview: …",
-   "responsibilities": [
-    "Coordinate scheduling and reservation requests following established processes",
-    "Communicate with clients to confirm details, provide updates, and address general inquiries",
-    "Maintain accurate records, calendars, and reservation documentation",
-    "Monitor timelines and ensure confirmations, updates, and changes are completed accurately"
-   ],
-   "qualifications": [
-    "Strong organizational and time-management skills",
-    "Clear written and verbal communication abilities",
-    "Attention to detail and accuracy",
-    "Ability to work independently in a remote environment"
-   ],
-   "url": "https://remoteOK.com/remote-jobs/remote-entry-level-scheduling-amp-coordinating-reservations-online-destination-careers-1137680",
    "first_seen": "2026-11-13T06:17:27.035Z"
   }
  ]
