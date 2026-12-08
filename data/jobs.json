@@ -1,7 +1,9 @@
 {
  "sample": false,
- "generated_at": "2026-12-07T02:58:15.610Z",
- "new_ids": [],
+ "generated_at": "2026-12-08T07:23:15.954Z",
+ "new_ids": [
+  "53590d07f7"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
@@ -13,7 +15,7 @@
   },
   "remoteok": {
    "ok": true,
-   "fetched": 99
+   "fetched": 100
   },
   "greenhouse": {
    "ok": true,
@@ -25,6 +27,39 @@
   }
  },
  "jobs": [
+  {
+   "id": "53590d07f7",
+   "title": "Billing Specialist",
+   "company": "Meltzer Hellrung LLC",
+   "category": "Customer Service and Support",
+   "niche": "Finance and Bookkeeping",
+   "source": "Remote OK",
+   "published_at": "2026-12-06T11:40:06.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Asia",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": null,
+   "score": 93,
+   "verification": "confirmed",
+   "summary": "About Meltzer Hellrung We strive to be the ânew generation immigration solutionsâ provider with an innovative spirit to disrupt and constantly improve the immigration process for companies, employees and their families. Founded in 2014, Meltzer Hellrung leverages technology, a service-oriented m…",
+   "responsibilities": [
+    "Billing and Invoicing",
+    "Take over invoice preparation and issuance from attorneys, and own the billing cycle in LeanLaw (billing remains open on a continuous basis)",
+    "Create invoices in the firm's billing management software for each new client matter, to be reviewed by responsible attorney for the matter. Creation of invoice",
+    "Create invoices for expenses incurred by the law firm on behalf of its clients."
+   ],
+   "qualifications": [
+    "Education",
+    "Bachelorâs degree in Business/Accounting/Finance or a related discipline",
+    "Experience",
+    "At least 2 years of billing, accounts receivable, or bookkeeping experience, ideally in a law firm or professional-services firm"
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+   "first_seen": "2026-12-08T07:23:15.954Z"
+  },
   {
    "id": "9150b2dc4d",
    "title": "International Expansion Operations Associate",
