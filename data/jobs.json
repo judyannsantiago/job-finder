@@ -1,13 +1,11 @@
 {
  "sample": false,
- "generated_at": "2026-12-08T07:23:15.954Z",
- "new_ids": [
-  "53590d07f7"
- ],
+ "generated_at": "2026-12-09T06:20:50.508Z",
+ "new_ids": [],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 56
+   "fetched": 60
   },
   "wwr": {
    "ok": true,
