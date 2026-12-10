@@ -1,11 +1,13 @@
 {
  "sample": false,
- "generated_at": "2026-12-09T06:20:50.508Z",
- "new_ids": [],
+ "generated_at": "2026-12-10T10:07:20.783Z",
+ "new_ids": [
+  "347b5ec4c1"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 60
+   "fetched": 56
   },
   "wwr": {
    "ok": true,
@@ -25,6 +27,34 @@
   }
  },
  "jobs": [
+  {
+   "id": "347b5ec4c1",
+   "title": "Technical Support Specialist II (12 month FTC)",
+   "company": "Smartsheet",
+   "category": "Customer Service and Support",
+   "niche": "Tech and SaaS Support",
+   "source": "We Work Remotely",
+   "published_at": "2026-12-09T18:34:35.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Full-Time",
+   "score": 91,
+   "verification": "confirmed",
+   "summary": "Headquarters: -REMOTE, AU- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insi…",
+   "responsibilities": [
+    "You Have:",
+    "Excellent written, verbal and interpersonal communication skills",
+    "1+ years of Technical or Customer support experience, or equivalent",
+    "Ability to demonstrate empathetic and confident issue ownership, assuring customers that if you can't solve their problem, you will ensure they are directed to "
+   ],
+   "qualifications": [],
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+   "first_seen": "2026-12-10T10:07:20.783Z"
+  },
   {
    "id": "53590d07f7",
    "title": "Billing Specialist",
@@ -588,39 +618,6 @@
    ],
    "qualifications": [],
    "url": "https://weworkremotely.com/remote-jobs/d2b-e-commerce-operations-coordinator-pharma-supplements-nz",
-   "first_seen": "2026-11-13T06:17:27.035Z"
-  },
-  {
-   "id": "2aeba73167",
-   "title": "HIL Support Specialist",
-   "company": "Extend Your Team",
-   "category": "Customer Service and Support",
-   "niche": "Home Services and Field Operations",
-   "source": "Remote OK",
-   "published_at": "2026-11-09T16:00:20.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Philippines",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": null,
-   "score": 100,
-   "verification": "confirmed",
-   "summary": "WHY JOIN EYT? Â Monthly Rate: Php80,000 - Php100,000 +$1,000 Sign-On Bonus â Start in November or December 2026! Â New hires whose contractor start date falls within November or December 2026 are eligible for a $1,000 USD sign-on bonus. The bonus is paid in two installments at the 2-month and 4-mo…",
-   "responsibilities": [
-    "Handle inbound and outbound HIL customer interactions through phone, Zendesk, SMS, Calendly, and other approved support channels.",
-    "Complete HIL Welcome Calls with newly approved customers and ensure required verification, disclosures, and customer understanding are completed before moving t",
-    "Assist customers with questions regarding their application, approval status, account terms, payments, AutoPay, available credit, account status, and other HIL-",
-    "Support contractors and HIL partners with application-status questions, customer follow-ups, documentation needs, and operational requests."
-   ],
-   "qualifications": [
-    "At least 2 years of experience in customer service, financial services, lending, mortgage, fintech, banking, or a similar operations environment.",
-    "Strong experience handling customers through phone, email, chat, or ticketing systems.",
-    "Experience working with external partners, merchants, contractors, vendors, or other third parties is highly preferred.",
-    "Experience supporting US-based customers is strongly preferred."
-   ],
-   "url": "https://remoteOK.com/remote-jobs/remote-hil-support-specialist-extend-your-team-1137711",
    "first_seen": "2026-11-13T06:17:27.035Z"
   }
  ]
