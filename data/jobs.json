@@ -1,13 +1,14 @@
 {
  "sample": false,
- "generated_at": "2026-12-10T10:07:20.783Z",
+ "generated_at": "2026-12-11T11:21:31.595Z",
  "new_ids": [
-  "347b5ec4c1"
+  "898e84728c",
+  "a2ccb996af"
  ],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 56
+   "fetched": 52
   },
   "wwr": {
    "ok": true,
@@ -27,6 +28,67 @@
   }
  },
  "jobs": [
+  {
+   "id": "898e84728c",
+   "title": "Executive Assistant",
+   "company": "Ping Identity",
+   "category": "Administrative Support",
+   "niche": "General (any industry)",
+   "source": "We Work Remotely",
+   "published_at": "2026-12-10T18:33:53.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Full-Time",
+   "score": 72,
+   "verification": "confirmed",
+   "summary": "Headquarters: AUS - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's something that inspires our company. People …",
+   "responsibilities": [
+    "Executive effectiveness",
+    "Proactively manage executive calendars, priorities and commitments.",
+    "Optimise leadership time around strategic business priorities, customers and partners.",
+    "Coordinate complex international travel and executive engagements."
+   ],
+   "qualifications": [],
+   "url": "https://weworkremotely.com/remote-jobs/ping-identity-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs",
+   "first_seen": "2026-12-11T11:21:31.595Z"
+  },
+  {
+   "id": "a2ccb996af",
+   "title": "Business Operations & Admin Coordinator",
+   "company": "D2B",
+   "category": "Operations Support",
+   "niche": "Finance and Bookkeeping",
+   "source": "Remote OK",
+   "published_at": "2026-12-10T08:01:04.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Philippines",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": null,
+   "score": 100,
+   "verification": "confirmed",
+   "summary": "Position : Business Operations & Admin CoordinatorÂ Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified …",
+   "responsibilities": [
+    "Track supplier bills, invoices, and payments across multiple business entities in Xero, organizing records for external bookkeepers and accountants while chasin",
+    "Compile clear weekly and monthly summaries of sales, costs, inventory, and outstanding items using Xero, Lightspeed POS, and Restoke.",
+    "Maintain accurate employee records, contracts, certifications, and licenses, while managing onboarding/offboarding checklists and tracking leave dates.",
+    "Support team rostering and timesheet accuracy in Deputy to ensure smooth payroll processing."
+   ],
+   "qualifications": [
+    "Proven experience in broad-based business administration or operations, with the confidence to take autonomous ownership of multi-functional workflows.",
+    "Working proficiency in Xero and core financial administration (accounts payable/receivable tracking, invoice reconciliation, and cost reporting; formal accounti",
+    "Hands-on experience with HR administration, including compliance recordkeeping, employee documentation, and onboarding processes.",
+    "Demonstrated background in social media scheduling, content calendar management, and basic digital marketing coordination."
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+   "first_seen": "2026-12-11T11:21:31.595Z"
+  },
   {
    "id": "347b5ec4c1",
    "title": "Technical Support Specialist II (12 month FTC)",
