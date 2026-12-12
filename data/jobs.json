@@ -1,14 +1,11 @@
 {
  "sample": false,
- "generated_at": "2026-12-11T11:21:31.595Z",
- "new_ids": [
-  "898e84728c",
-  "a2ccb996af"
- ],
+ "generated_at": "2026-12-12T11:40:20.651Z",
+ "new_ids": [],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 52
+   "fetched": 48
   },
   "wwr": {
    "ok": true,
@@ -561,126 +558,6 @@
    "qualifications": [],
    "url": "https://weworkremotely.com/remote-jobs/elation-health-contract-operations-associate",
    "first_seen": "2026-11-20T02:48:45.805Z"
-  },
-  {
-   "id": "0f179d2073",
-   "title": "Remote Office Assistant",
-   "company": "Coalition Technologies ",
-   "category": "Administrative Support",
-   "niche": "Finance and Bookkeeping",
-   "source": "Remotive",
-   "published_at": "2026-11-11T20:17:48.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Worldwide",
-   "languages": "English",
-   "salary": "$35,3k- $52k",
-   "salary_max": 353000,
-   "type": "Full-time",
-   "score": 93,
-   "verification": "confirmed",
-   "summary": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to…",
-   "responsibilities": [
-    "Answering phones and emails",
-    "Completing entry-level bookkeeping tasks, including recording expenses, organizing receipts, and maintaining transaction records",
-    "Resolving billing issues with clients and internal team members",
-    "Providing account access, usage reports, data analysis, and other ad hoc support for team members"
-   ],
-   "qualifications": [
-    "The ideal candidate will have:",
-    "Willingness to learn, grow, and collaborate with the team and company as a whole",
-    "Excellent verbal and written communication skills",
-    "High level of discretion, ethics, and trustworthiness"
-   ],
-   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-   "first_seen": "2026-11-14T01:56:23.650Z"
-  },
-  {
-   "id": "662ed0a794",
-   "title": "Part-Time Data Entry Specialist",
-   "company": "APADCode",
-   "category": "Administrative Support",
-   "source": "We Work Remotely",
-   "published_at": "2026-11-11T17:01:04.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Asia Only",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 82,
-   "verification": "confirmed",
-   "summary": "Headquarters: Bangalore, Karnataka, India URL: https://apadcode.com About APADCode APADCode is a technology and business solutions company providing software development, data management, and operational support services to businesses. We are looking for reliable, detail-oriented individuals to join…",
-   "responsibilities": [
-    "Enter, update, and maintain information in spreadsheets, databases, and internal systems.",
-    "Review and verify data for accuracy and completeness.",
-    "Organize digital documents, records, and files.",
-    "Perform basic online research and information collection."
-   ],
-   "qualifications": [
-    "English Proficiency: Upper-intermediate (B2) level or higher, with good written and verbal communication skills.",
-    "Computer Skills: Basic proficiency in using computers, web browsers, email, and spreadsheets.",
-    "Internet Connection: Reliable, stable internet connection suitable for remote work.",
-    "Equipment: Access to a personal laptop or desktop computer."
-   ],
-   "url": "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
-   "first_seen": "2026-11-13T06:17:27.035Z"
-  },
-  {
-   "id": "67d7e51c64",
-   "title": "Bookkeeper &amp; Admin Support Specialist - Dayshift Remote",
-   "company": "D2B",
-   "category": "Customer Service and Support",
-   "niche": "Finance and Bookkeeping",
-   "source": "We Work Remotely",
-   "published_at": "2026-11-11T17:00:39.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Philippines",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 82,
-   "verification": "confirmed",
-   "summary": "Headquarters: Manila, Metro Manila, Philippines URL: https://jobs.workable.com/company/dcaVtKQqXr9FwBNppNCBH9/jobs-at-d2b Position: Bookkeeper & Admin Support Specialist Salary: Php 60,000 - Php 75,000/month Working Hours & Conditions: AU Working Hours and Holidays Employment: Full Time - Independen…",
-   "responsibilities": [
-    "Core Bookkeeping",
-    "Perform regular bank reconciliations across all three business entities.",
-    "Manage invoicing, accounts receivable, accounts payable, and statement reconciliations.",
-    "Process payroll accurately, efficiently, and on time."
-   ],
-   "qualifications": [],
-   "url": "https://weworkremotely.com/remote-jobs/d2b-bookkeeper-admin-support-specialist-dayshift-remote",
-   "first_seen": "2026-11-13T06:17:27.035Z"
-  },
-  {
-   "id": "e50563d66d",
-   "title": "E-commerce &amp; Operations Coordinator (Pharma/Supplements) - NZ",
-   "company": "D2B",
-   "category": "Operations Support",
-   "source": "We Work Remotely",
-   "published_at": "2026-11-11T17:00:34.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Philippines",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 100,
-   "verification": "confirmed",
-   "summary": "Headquarters: Manila, Metro Manila, Philippines URL: https://jobs.workable.com/company/dcaVtKQqXr9FwBNppNCBH9/jobs-at-d2b About the CompanyThe client is a New Zealand-based wellness brand specialising in nutritional supplements and wellness products. The company is committed to developing high-quali…",
-   "responsibilities": [
-    "Manage customer enquiries across email, live chat, helpdesk, website, and social media channels.",
-    "Oversee online order processing, tracking, amendments, cancellations, refunds, returns, and subscription changes.",
-    "Coordinate with couriers and third-party logistics (3PL) providers to resolve delivery issues and fulfilment discrepancies.",
-    "Monitor customer feedback, identify recurring issues, and prepare monthly customer insights reports."
-   ],
-   "qualifications": [],
-   "url": "https://weworkremotely.com/remote-jobs/d2b-e-commerce-operations-coordinator-pharma-supplements-nz",
-   "first_seen": "2026-11-13T06:17:27.035Z"
   }
  ]
 }
