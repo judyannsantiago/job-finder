@@ -1,7 +1,9 @@
 {
  "sample": false,
- "generated_at": "2026-12-13T09:24:49.301Z",
- "new_ids": [],
+ "generated_at": "2026-12-14T09:49:03.482Z",
+ "new_ids": [
+  "0f179d2073"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
@@ -25,6 +27,39 @@
   }
  },
  "jobs": [
+  {
+   "id": "0f179d2073",
+   "title": "Remote Office Assistant",
+   "company": "Coalition Technologies ",
+   "category": "Administrative Support",
+   "niche": "Finance and Bookkeeping",
+   "source": "Remotive",
+   "published_at": "2026-12-11T20:18:13.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Worldwide",
+   "languages": "English",
+   "salary": "$35,3k- $52k",
+   "salary_max": 353000,
+   "type": "Full-time",
+   "score": 93,
+   "verification": "confirmed",
+   "summary": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to…",
+   "responsibilities": [
+    "Answering phones and emails",
+    "Completing entry-level bookkeeping tasks, including recording expenses, organizing receipts, and maintaining transaction records",
+    "Resolving billing issues with clients and internal team members",
+    "Providing account access, usage reports, data analysis, and other ad hoc support for team members"
+   ],
+   "qualifications": [
+    "The ideal candidate will have:",
+    "Willingness to learn, grow, and collaborate with the team and company as a whole",
+    "Excellent verbal and written communication skills",
+    "High level of discretion, ethics, and trustworthiness"
+   ],
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+   "first_seen": "2026-12-14T09:49:03.482Z"
+  },
   {
    "id": "898e84728c",
    "title": "Executive Assistant",
