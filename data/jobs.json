@@ -1,13 +1,13 @@
 {
  "sample": false,
- "generated_at": "2026-12-14T09:49:03.482Z",
+ "generated_at": "2026-12-15T15:53:51.452Z",
  "new_ids": [
-  "0f179d2073"
+  "d38e9de9e2"
  ],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 48
+   "fetched": 44
   },
   "wwr": {
    "ok": true,
@@ -27,6 +27,29 @@
   }
  },
  "jobs": [
+  {
+   "id": "d38e9de9e2",
+   "title": "Customer Success Account Manager",
+   "company": "Adobe",
+   "category": "Customer Service and Support",
+   "niche": "General (any industry)",
+   "source": "Remote OK",
+   "published_at": "2026-12-14T09:00:22.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Asia",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": null,
+   "score": 70,
+   "verification": "confirmed",
+   "summary": "Adobe At Adobe, weâre on a mission to change the world through digital experiences - now powered by an AI-first approach. We enable everyone, from individual creators to global enterprises, with the tools to create, collaborate, and deliver exceptional digital content with speed, intelligence, and…",
+   "responsibilities": [],
+   "qualifications": [],
+   "url": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
+   "first_seen": "2026-12-15T15:53:51.452Z"
+  },
   {
    "id": "0f179d2073",
    "title": "Remote Office Assistant",
