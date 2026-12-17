@@ -1,11 +1,13 @@
 {
  "sample": false,
- "generated_at": "2026-12-16T09:41:05.989Z",
- "new_ids": [],
+ "generated_at": "2026-12-17T02:00:11.290Z",
+ "new_ids": [
+  "98e9780e3b"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 44
+   "fetched": 48
   },
   "wwr": {
    "ok": true,
@@ -25,6 +27,39 @@
   }
  },
  "jobs": [
+  {
+   "id": "98e9780e3b",
+   "title": "Intuit TurboTax, Customer Support Representative (US-REMOTE)",
+   "company": "Working Solutions",
+   "category": "Customer Service and Support",
+   "niche": "Home Services and Field Operations",
+   "source": "We Work Remotely",
+   "published_at": "2026-12-17T00:32:23.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English (other languages mentioned, not required)",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Contract",
+   "score": 82,
+   "verification": "confirmed",
+   "summary": "Headquarters: Texas URL: https://jobs.workingsolutions.com/ Responsibilities No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. You will assist customers via various support channels including…",
+   "responsibilities": [
+    "No tax experience required! Support TurboTax customers by guiding them through the software, answering account questions, and helping them find prior returns. Y",
+    "This is a temporary role and a great way to boost your resume while earning extra income.",
+    "No experience is required; educational courses will be provided.",
+    "You will also get priority consideration for your next contract at Working Solutions when you join and work through Tax Day!"
+   ],
+   "qualifications": [
+    "Quiet, uninterrupted space",
+    "Organized desk area",
+    "Professional appearance (when on camera)",
+    "Personal computer (no tablet)"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+   "first_seen": "2026-12-17T02:00:11.290Z"
+  },
   {
    "id": "d38e9de9e2",
    "title": "Customer Success Account Manager",
