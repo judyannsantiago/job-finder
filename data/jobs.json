@@ -1,11 +1,11 @@
 {
  "sample": false,
- "generated_at": "2026-12-21T00:52:57.561Z",
+ "generated_at": "2026-12-22T02:58:44.083Z",
  "new_ids": [],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 56
+   "fetched": 52
   },
   "wwr": {
    "ok": true,
@@ -591,34 +591,6 @@
    "qualifications": [],
    "url": "https://weworkremotely.com/remote-jobs/mixpanel-digital-adoption-lifecycle-manager-customer-success",
    "first_seen": "2026-11-23T02:08:30.032Z"
-  },
-  {
-   "id": "03fd768252",
-   "title": "Junior Finance &amp; Billing Associate",
-   "company": "Ledgy",
-   "category": "Customer Service and Support",
-   "niche": "Finance and Bookkeeping",
-   "source": "We Work Remotely",
-   "published_at": "2026-11-21T18:31:36.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Anywhere in the World",
-   "languages": "English (other languages mentioned, not required)",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 93,
-   "verification": "confirmed",
-   "summary": "Headquarters: Germany (Remote); London, United Kingdom; Poland (Remote); Romania (Remote); Spain (Remote) At Ledgy, we’re on a mission to make Europe a powerhouse of entrepreneurship by building a modern, tech-driven equity management and financial reporting platform for private and public companies…",
-   "responsibilities": [
-    "Billing operations",
-    "Own the full billing cycle end to end: set up subscriptions, coordinate invoices and credit note issuing, and manage renewals on time and accurately through our",
-    "Make sure billing data, contracts and invoicing terms are kept in sync with tools used by Sales and Customer Success",
-    "Follow up on open receivables, reconcile incoming payments and coordinate dunning"
-   ],
-   "qualifications": [],
-   "url": "https://weworkremotely.com/remote-jobs/ledgy-junior-finance-billing-associate",
-   "first_seen": "2026-11-22T01:51:45.679Z"
   }
  ]
 }
