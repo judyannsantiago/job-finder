@@ -1,7 +1,9 @@
 {
  "sample": false,
- "generated_at": "2026-12-30T02:22:41.995Z",
- "new_ids": [],
+ "generated_at": "2026-12-31T02:06:31.586Z",
+ "new_ids": [
+  "d0f76f88b7"
+ ],
  "sources": {
   "remotive": {
    "ok": true,
@@ -25,6 +27,39 @@
   }
  },
  "jobs": [
+  {
+   "id": "d0f76f88b7",
+   "title": "Basque (Euskara) &amp; English | Remote Customer Support | Phone &amp; Email",
+   "company": "Modsquad",
+   "category": "Customer Service and Support",
+   "niche": "General (any industry)",
+   "source": "We Work Remotely",
+   "published_at": "2026-12-30T19:11:10.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English (other languages mentioned, not required)",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Contract",
+   "score": 78,
+   "verification": "confirmed",
+   "summary": "Headquarters: USA URL: https://modsquad.com/ We Could Use Someone Like You in Our Crew. Note: Candidates may reside in any country, provided they are legally authorized to work in their country of residence. ModSquad has partnered with a leading music streaming platform and is looking for experience…",
+   "responsibilities": [
+    "Provide customer support in Basque/Euskara and English.",
+    "Respond to customer inquiries, troubleshoot issues, and find solutions.",
+    "Navigate multiple systems while maintaining accurate customer records.",
+    "Follow established support procedures, security requirements, and escalation guidelines."
+   ],
+   "qualifications": [
+    "Windows 11 or macOS Sequoia/Tahoe.",
+    "Minimum 8 GB RAM (16 GB recommended).",
+    "Broadband internet with at least 40 Mbps download speed.",
+    "Webcam or smartphone capable of taking clear photos."
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/modsquad-basque-euskara-english-remote-customer-support-phone-email?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+   "first_seen": "2026-12-31T02:06:31.586Z"
+  },
   {
    "id": "f1baf24745",
    "title": "Remote Event Operations Specialist",
@@ -295,39 +330,6 @@
    ],
    "qualifications": [],
    "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate",
-   "first_seen": "2026-12-01T10:21:21.461Z"
-  },
-  {
-   "id": "db5c149cae",
-   "title": "Onboarding Operations Specialist 1",
-   "company": "Twilio",
-   "category": "Operations Support",
-   "niche": "Recruitment and HR",
-   "source": "We Work Remotely",
-   "published_at": "2026-11-30T18:33:00.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Anywhere in the World",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 93,
-   "verification": "confirmed",
-   "summary": "Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedica…",
-   "responsibilities": [
-    "In this role, you’ll:",
-    "Provide support for common customer inquiries received by email to ensure customers have an excellent experience with Twilio.",
-    "Assess the nature of product or service issues and resolve basic-to-intermediate level problems.",
-    "Log customer interactions and tag/categorize issues accordingly."
-   ],
-   "qualifications": [
-    "Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just",
-    "Required:",
-    "You're thorough, organized, and detail-oriented, and you’re able to prioritize and execute multiple processes.",
-    "Experience Required: 1 - 3 Yrs*( depending on candidature)"
-   ],
-   "url": "https://weworkremotely.com/remote-jobs/twilio-onboarding-operations-specialist-1",
    "first_seen": "2026-12-01T10:21:21.461Z"
   }
  ]
