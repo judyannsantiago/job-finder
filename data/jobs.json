@@ -1,13 +1,13 @@
 {
  "sample": false,
- "generated_at": "2026-12-31T02:06:31.586Z",
+ "generated_at": "2027-01-01T02:21:58.244Z",
  "new_ids": [
-  "d0f76f88b7"
+  "b543f7dbc7"
  ],
  "sources": {
   "remotive": {
    "ok": true,
-   "fetched": 40
+   "fetched": 36
   },
   "wwr": {
    "ok": true,
@@ -92,6 +92,39 @@
    ],
    "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
    "first_seen": "2026-12-28T01:54:38.549Z"
+  },
+  {
+   "id": "b543f7dbc7",
+   "title": "$6K Monthly Customer Service Agent",
+   "company": "LaBottega USA",
+   "category": "Customer Service and Support",
+   "niche": "General (any industry)",
+   "source": "Remote OK",
+   "published_at": "2026-12-23T16:19:41.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Not stated",
+   "languages": "English",
+   "salary": "$200,000-240,000/yr",
+   "salary_max": 240000,
+   "type": null,
+   "score": 83,
+   "verification": "needs",
+   "summary": "DO NOT APPLY IF YOU ARE NOT CURRENTLY LIVING IN THE UNITED STATES OF AMERICA. We are looking for a reliable, customer-focused Customer Service Representative to join our team. In this role, you will serve as the voice of our company, helping customers navigate products, resolve issues, and leave eve…",
+   "responsibilities": [
+    "â¢ Customer Communication: Answer inbound phone calls, emails, live chats, or social media messages.",
+    "â¢ Issue Resolution: Investigate and resolve product or service complaints with empathy and efficiency.",
+    "â¢ Order Processing: Handle customer orders, returns, exchanges, refunds, and account updates. completing online auction payments",
+    "â¢ Product Knowledge: Maintain a strong, up-to-date understanding of company offerings, policies, and procedures.Â"
+   ],
+   "qualifications": [
+    "ââ¢ Education: High school diploma or GED equivalent (some college or a degree is a plus).",
+    "ââ¢ Communication Skills: Clear verbal and written communication with active listening capabilities.",
+    "ââ¢ Problem-Solving: Strong analytical skills to diagnose issues and find practical solutions.",
+    "ââ¢ Technical Proficiency: Comfortable using computers, VoIP phone systems, CRM tools, and chat software."
+   ],
+   "url": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
+   "first_seen": "2027-01-01T02:21:58.244Z"
   },
   {
    "id": "98e9780e3b",
@@ -303,34 +336,6 @@
    ],
    "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
    "first_seen": "2026-12-08T07:23:15.954Z"
-  },
-  {
-   "id": "9150b2dc4d",
-   "title": "International Expansion Operations Associate",
-   "company": "Coinbase",
-   "category": "Operations Support",
-   "niche": "Legal and Compliance",
-   "source": "We Work Remotely",
-   "published_at": "2026-12-01T06:02:12.000Z",
-   "date_type": "published",
-   "remote": "confirmed",
-   "eligible_location": "Anywhere in the World",
-   "languages": "English",
-   "salary": null,
-   "salary_max": 0,
-   "type": "Full-Time",
-   "score": 79,
-   "verification": "confirmed",
-   "summary": "Headquarters: Remote - UK Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls…",
-   "responsibilities": [
-    "Own end-to-end operational planning for asset listings in new market entries, ensuring compliance, liquidity, and support workflows are aligned for a high-trust",
-    "Translate regulatory, product, and compliance requirements into scalable, documented processes that support growth across multiple jurisdictions",
-    "Drive resolution of cross-regional bottlenecks by analyzing workflow data, identifying root causes, and implementing scalable solutions",
-    "Partner with Product, Engineering, Legal, Compliance, and regional teams to align on SLAs, escalation paths, and launch readiness criteria"
-   ],
-   "qualifications": [],
-   "url": "https://weworkremotely.com/remote-jobs/coinbase-international-expansion-operations-associate",
-   "first_seen": "2026-12-01T10:21:21.461Z"
   }
  ]
 }
