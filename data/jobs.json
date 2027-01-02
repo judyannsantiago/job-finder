@@ -1,8 +1,8 @@
 {
  "sample": false,
- "generated_at": "2027-01-01T02:21:58.244Z",
+ "generated_at": "2027-01-02T02:23:12.802Z",
  "new_ids": [
-  "b543f7dbc7"
+  "8bbc075400"
  ],
  "sources": {
   "remotive": {
@@ -27,6 +27,34 @@
   }
  },
  "jobs": [
+  {
+   "id": "8bbc075400",
+   "title": "E-commerce &amp; Operations Specialist (Shopify &amp; AI)",
+   "company": "Dr. Dobias Healing Solutions Inc.",
+   "category": "Operations Support",
+   "niche": "E-commerce",
+   "source": "We Work Remotely",
+   "published_at": "2027-01-02T00:39:59.000Z",
+   "date_type": "published",
+   "remote": "confirmed",
+   "eligible_location": "Anywhere in the World",
+   "languages": "English",
+   "salary": null,
+   "salary_max": 0,
+   "type": "Full-Time",
+   "score": 88,
+   "verification": "confirmed",
+   "summary": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-loving team that tak…",
+   "responsibilities": [
+    "Shopify & E-commerce Optimization: Manage and improve our Shopify Plus store, which serves customers in Canada, the U.S., and internationally. Keep product page",
+    "Supply Chain, Inventory & Fulfillment Support: Help keep our products in stock where customers need them. Track inventory across our North American warehouses a",
+    "AI-Powered Operations & Administration: Use AI tools to help run the company smoothly: organizing projects and keeping trackers and documents up to date. Help w",
+    "Cross-Team Project Delivery: Partner closely with Marketing, Operations, and our founder to keep website, operations, and marketing projects moving smoothly and"
+   ],
+   "qualifications": [],
+   "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+   "first_seen": "2027-01-02T02:23:12.802Z"
+  },
   {
    "id": "d0f76f88b7",
    "title": "Basque (Euskara) &amp; English | Remote Customer Support | Phone &amp; Email",
